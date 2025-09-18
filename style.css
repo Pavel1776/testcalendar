@@ -91,3 +91,33 @@ h1 {
   padding: 2px 6px;
   border-radius: 4px;
 }
+
+/* 🔘 Переключатели месяцев */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+  gap: 10px;
+}
+
+.controls button {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  cursor: pointer;
+  border-radius: 5px;
+  
+}
+.controls button:hover{
+  color:red;
+}
+
+.controls button:hover {
+  background: #e0e0e0;
+}
+
+#monthLabel {
+  font-weight: bold;
+  font-size: 18px;
+}

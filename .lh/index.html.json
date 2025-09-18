@@ -3,7 +3,7 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 7,
+            "activePatchIndex": 8,
             "patches": [
                 {
                     "date": 1758096393335,
@@ -36,6 +36,10 @@
                 {
                     "date": 1758169017176,
                     "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,19 @@\n+<!DOCTYPE html>\n+<html lang=\"ru\">\n+\n+<head>\n+  <meta charset=\"UTF-8\" />\n+  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n+  <title>Календари привычек</title>\n+  <link href=\"style.css\" rel=\"stylesheet\" />\n+</head>\n+\n+<body>\n+  <h1>Календари привычек - Сентябрь</h1>\n+\n+  <div class=\"calendars-container\" id=\"calendars\"></div>\n+\n+  <script src=\"script.js\"></script>\n+</body>\n+\n+</html>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1758206301231,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,12 +8,38 @@\n   <link href=\"style.css\" rel=\"stylesheet\" />\n </head>\n \n <body>\n-  <h1>Календари привычек - Сентябрь</h1>\n \n-  <div class=\"calendars-container\" id=\"calendars\"></div>\n+  <h1>Календари привычек</h1>\n \n+  <!-- Панель переключения месяцев -->\n+  <div class=\"controls\">\n+    <button id=\"prevBtn\">← Предыдущий</button>\n+    <span id=\"monthLabel\"></span>\n+    <button id=\"nextBtn\">Следующий →</button>\n+  </div>\n+\n+  <div class=\"calendars-container\">\n+    <!-- Первый календарь -->\n+    <div class=\"calendar\">\n+      <h2>Подъём в <span class=\"highlight\">5:00</span></h2>\n+      <div class=\"calendar-grid\" id=\"calendar1\"></div>\n+    </div>\n+\n+    <!-- Второй календарь -->\n+    <div class=\"calendar\">\n+      <h2>Ложиться в <span class=\"highlight\">21:30</span></h2>\n+      <div class=\"calendar-grid\" id=\"calendar2\"></div>\n+    </div>\n+\n+    <!-- Третий календарь -->\n+    <div class=\"calendar\">\n+      <h2>Не спать после обеда</h2>\n+      <div class=\"calendar-grid\" id=\"calendar3\"></div>\n+    </div>\n+  </div>\n+\n   <script src=\"script.js\"></script>\n </body>\n \n </html>\n\\ No newline at end of file\n"
                 }
             ],
             "date": 1758096393335,

@@ -9,9 +9,35 @@
 </head>
 
 <body>
-  <h1>Календари привычек - Сентябрь</h1>
 
-  <div class="calendars-container" id="calendars"></div>
+  <h1>Календари привычек</h1>
+
+  <!-- Панель переключения месяцев -->
+  <div class="controls">
+    <button id="prevBtn">← Предыдущий</button>
+    <span id="monthLabel"></span>
+    <button id="nextBtn">Следующий →</button>
+  </div>
+
+  <div class="calendars-container">
+    <!-- Первый календарь -->
+    <div class="calendar">
+      <h2>Подъём в <span class="highlight">5:00</span></h2>
+      <div class="calendar-grid" id="calendar1"></div>
+    </div>
+
+    <!-- Второй календарь -->
+    <div class="calendar">
+      <h2>Ложиться в <span class="highlight">21:30</span></h2>
+      <div class="calendar-grid" id="calendar2"></div>
+    </div>
+
+    <!-- Третий календарь -->
+    <div class="calendar">
+      <h2>Не спать после обеда</h2>
+      <div class="calendar-grid" id="calendar3"></div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
